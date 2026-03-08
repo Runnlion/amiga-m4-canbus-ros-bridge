@@ -1,0 +1,3 @@
+[submodule "submodule/amiga-dev-kit"]
+	path = submodule/amiga-dev-kit
+	url = https://github.com/farm-ng/amiga-dev-kit.git
